@@ -1,2 +1,2 @@
 # Expense-Analysis-System
-1st Semester C Programming Project.
+C Programming Project Sem-I (PBL) Project.
